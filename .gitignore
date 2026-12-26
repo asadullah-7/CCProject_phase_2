@@ -4,3 +4,5 @@ parser.tab.h
 parser.output
 compiler
 *.o
+
+
